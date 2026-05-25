@@ -17,7 +17,7 @@ aws = [
 dev = [
     "pytest>=8.0",
     "freezegun>=1.5",
-    "mypy>=1.10",
+    "mypy>=2.1.0",
     "types-pytz",
     "pandas-stubs>=2.0",  # quiet missing-stub warnings on calendar.py imports
     "scipy-stubs>=1.13",  # quiet missing-stub warnings on pricing.py imports
